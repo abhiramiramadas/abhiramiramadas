@@ -3,7 +3,7 @@
 IT graduate · Builds things, breaks them, fixes them (eventually)
 Interested in UI/UX, web dev, and anything aesthetically pleasing for no particular reason.
 
-Currently learning: **Machine Learning · React · Cloud (GCP + AWS) · Electron**
+Currently learning: SAP
 
 ---
 
