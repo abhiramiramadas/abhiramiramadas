@@ -1,4 +1,4 @@
-<a href="https://koiportfolio.vercel.app"><img src="assets/pond.svg" alt="hi, i'm abby. sap by weekday, strange little websites by weekend" width="100%"></a>
+<a href="https://koiportfolio.vercel.app"><img src="assets/pond.svg" alt="hi, i'm abby. sap by weekday, websites by weekend" width="100%"></a>
 
 <p align="center">
 i make small, slightly unhinged, very pretty things on the internet.<br>
