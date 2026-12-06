@@ -21,26 +21,22 @@ then i spend three hours fixing the alignment and call it productivity.
 
 **things i made**
 
-| | |
-|---|---|
-| [the daily abby](https://abhiramiramadas.github.io/newspaper/) | a newspaper that prints itself every morning |
-| [speakeasy](https://say-something-please.vercel.app/) | tiny games for people who freeze when it's their turn to talk |
-| [attention atlas](https://abhiramiramadas.github.io/attention-atlas/) | a transformer from scratch, and a map of what every head learned |
-| [the observatory](https://abhiramiramadas.github.io/observatory/) | a public log of things i'm trying to understand |
-| [field](https://field-beta.vercel.app/) | a chaotic little physics playground |
-| [still with you](https://underthesamesky.vercel.app/) | a quiet sky to leave how you feel |
+- **[the daily abby](https://abhiramiramadas.github.io/newspaper/)** · a newspaper that prints itself every morning
+- **[speakeasy](https://say-something-please.vercel.app/)** · tiny games for people who freeze when it's their turn to talk
+- **[attention atlas](https://abhiramiramadas.github.io/attention-atlas/)** · a transformer from scratch, and a map of what every head learned
+- **[the observatory](https://abhiramiramadas.github.io/observatory/)** · a public log of things i'm trying to understand
+- **[field](https://field-beta.vercel.app/)** · a chaotic little physics playground
+- **[still with you](https://underthesamesky.vercel.app/)** · a quiet sky to leave how you feel
 
 <sub>more in <a href="https://koiportfolio.vercel.app">the pond</a></sub>
 
 **stack, honestly**
 
-| | |
-|---|---|
-| html / css | so things don't look ugly |
-| javascript | makes things move |
-| react | makes things complicated |
-| python | personality trait |
-| sap | pays for everything else on this list |
-| figma | where everything looks perfect before reality |
+- **html / css** · so things don't look ugly
+- **javascript** · makes things move
+- **react** · makes things complicated
+- **python** · personality trait
+- **sap** · pays for everything else on this list
+- **figma** · where everything looks perfect before reality
 
 <p align="center"><sub>made in trivandrum, with koi</sub></p>
