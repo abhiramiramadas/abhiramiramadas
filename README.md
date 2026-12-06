@@ -3,7 +3,7 @@
 IT graduate · Builds things, breaks them, fixes them (eventually)
 Interested in UI/UX, web dev, and anything aesthetically pleasing for no particular reason.
 
-🐟 **New portfolio:** [koiportfolio.vercel.app](https://koiportfolio.vercel.app/)
+**portfolio:** [koiportfolio.vercel.app](https://koiportfolio.vercel.app/)
 
 Currently learning: SAP
 
