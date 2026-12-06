@@ -1,7 +1,6 @@
 # Abhirami Ramadas
 
 IT graduate · Builds things, breaks them, fixes them (eventually)
-Interested in UI/UX, web dev, and anything aesthetically pleasing for no particular reason.
 
 **portfolio:** [koiportfolio.vercel.app](https://koiportfolio.vercel.app/)
 
