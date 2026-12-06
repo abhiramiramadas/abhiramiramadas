@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="hi, i'm abhi. a koi pond banner">
+  <defs>
+    <radialGradient id="water" cx="50%" cy="40%" r="75%">
+      <stop offset="0" stop-color="#1f4c47"/>
+      <stop offset="0.6" stop-color="#123634"/>
+      <stop offset="1" stop-color="#081c1b"/>
+    </radialGradient>
+    <radialGradient id="pad" cx="40%" cy="35%" r="70%">
+      <stop offset="0" stop-color="#6aa85a"/>
+      <stop offset="0.7" stop-color="#3d7a3e"/>
+      <stop offset="1" stop-color="#24552c"/>
+    </radialGradient>
+    <radialGradient id="moon" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#fffbe8" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#fffbe8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fin" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+    <filter id="blur2"><feGaussianBlur stdDeviation="1.2"/></filter>
+
+    <!-- one koi, pointing right, ~120px long -->
+    <g id="koiBody">
+      <path d="M-62 0 C-80 -18 -96 -20 -104 -14 C-96 -4 -96 4 -104 14 C-96 20 -80 18 -62 0Z" fill="url(#fin)">
+        <animateTransform attributeName="transform" type="skewY" values="-10;10;-10" dur="1.1s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-20 -8 C-24 -24 -10 -32 -2 -30 C-4 -20 -8 -14 -12 -8Z" fill="url(#fin)"/>
+      <path d="M-20 8 C-24 24 -10 32 -2 30 C-4 20 -8 14 -12 8Z" fill="url(#fin)"/>
+      <path d="M30 0 C30 -11 16 -15 0 -15 C-24 -14 -48 -8 -64 0 C-48 8 -24 14 0 15 C16 15 30 11 30 0Z"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#water)"/>
+
+  <!-- caustic light -->
+  <g opacity=".07" stroke="#cfeee6" stroke-width="1.5" fill="none">
+    <path d="M0 60 Q150 30 300 70 T600 60 T900 80 T1200 50"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M0 60 Q150 30 300 70 T600 60 T900 80 T1200 50;M0 70 Q150 50 300 50 T600 80 T900 60 T1200 70;M0 60 Q150 30 300 70 T600 60 T900 80 T1200 50"/></path>
+    <path d="M0 160 Q150 130 300 170 T600 150 T900 180 T1200 150"><animate attributeName="d" dur="11s" repeatCount="indefinite" values="M0 160 Q150 130 300 170 T600 150 T900 180 T1200 150;M0 150 Q150 170 300 140 T600 170 T900 150 T1200 170;M0 160 Q150 130 300 170 T600 150 T900 180 T1200 150"/></path>
+    <path d="M0 260 Q150 230 300 270 T600 250 T900 280 T1200 250"><animate attributeName="d" dur="10s" repeatCount="indefinite" values="M0 260 Q150 230 300 270 T600 250 T900 280 T1200 250;M0 250 Q150 270 300 240 T600 270 T900 250 T1200 270;M0 260 Q150 230 300 270 T600 250 T900 280 T1200 250"/></path>
+  </g>
+
+  <!-- koi (shadow + body) swimming along loops -->
+  <g>
+    <g opacity=".35" filter="url(#soft)" transform="translate(10 14)"><use href="#koiBody" fill="#000"/><animateMotion dur="26s" repeatCount="indefinite" rotate="auto" path="M-150 230 C150 120 380 300 640 210 S1050 90 1350 180"/></g>
+    <g fill="#f6f0e4"><use href="#koiBody"/>
+      <ellipse cx="6" cy="-3" rx="13" ry="7" fill="#e0441c"/><ellipse cx="-30" cy="2" rx="11" ry="6" fill="#e0441c"/>
+      <animateMotion dur="26s" repeatCount="indefinite" rotate="auto" path="M-150 230 C150 120 380 300 640 210 S1050 90 1350 180"/></g>
+
+    <g opacity=".35" filter="url(#soft)" transform="translate(10 14)"><use href="#koiBody" fill="#000"/><animateMotion dur="32s" begin="-12s" repeatCount="indefinite" rotate="auto" path="M1350 80 C1050 160 820 40 560 110 S150 260 -150 140"/></g>
+    <g fill="#f3b23a"><use href="#koiBody"/><ellipse cx="0" cy="0" rx="16" ry="6" fill="#ffe08a" opacity=".8"/>
+      <animateMotion dur="32s" begin="-12s" repeatCount="indefinite" rotate="auto" path="M1350 80 C1050 160 820 40 560 110 S150 260 -150 140"/></g>
+
+    <g opacity=".35" filter="url(#soft)" transform="translate(10 14)"><use href="#koiBody" fill="#000"/><animateMotion dur="38s" begin="-25s" repeatCount="indefinite" rotate="auto" path="M-150 60 C250 20 500 160 760 280 S1100 300 1350 260"/></g>
+    <g fill="#f4ede2"><use href="#koiBody"/><ellipse cx="4" cy="2" rx="12" ry="6" fill="#141414"/><ellipse cx="-26" cy="-2" rx="9" ry="5" fill="#d63e1a"/>
+      <animateMotion dur="38s" begin="-25s" repeatCount="indefinite" rotate="auto" path="M-150 60 C250 20 500 160 760 280 S1100 300 1350 260"/></g>
+  </g>
+
+  <!-- moon reflection -->
+  <circle cx="1050" cy="70" r="70" fill="url(#moon)"/>
+  <g>
+    <circle cx="1050" cy="70" r="20" fill="#f6f2df"/>
+    <circle cx="1060" cy="63" r="18" fill="#173f3c"/>
+    <animateTransform attributeName="transform" type="translate" values="0 0;2 0;0 0;-2 0;0 0" dur="4s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- lily pads + lotus -->
+  <g>
+    <g transform="translate(70 60)"><circle r="44" fill="#000" opacity=".3" filter="url(#soft)" transform="translate(6 8)"/><path d="M0 0 L39.1 22.4 A45 45 0 1 1 44.9 3.6Z" fill="url(#pad)" stroke="#1d4a26" stroke-opacity=".5"/>
+      <g fill="#f4a8c2"><ellipse rx="7" ry="16" transform="rotate(0)"/><ellipse rx="7" ry="16" transform="rotate(45)"/><ellipse rx="7" ry="16" transform="rotate(90)"/><ellipse rx="7" ry="16" transform="rotate(135)"/></g>
+      <g fill="#fbd8e2"><ellipse rx="5" ry="10" transform="rotate(22)"/><ellipse rx="5" ry="10" transform="rotate(67)"/><ellipse rx="5" ry="10" transform="rotate(112)"/><ellipse rx="5" ry="10" transform="rotate(157)"/></g>
+      <circle r="4" fill="#f6d35a"/></g>
+    <g transform="translate(180 290)"><circle r="36" fill="#000" opacity=".3" filter="url(#soft)" transform="translate(5 7)"/><path d="M0 0 L-29.6 -23.8 A38 38 0 1 1 -36.9 -9.0Z" fill="url(#pad)" stroke="#1d4a26" stroke-opacity=".5"/></g>
+    <g transform="translate(1150 250)"><circle r="40" fill="#000" opacity=".3" filter="url(#soft)" transform="translate(5 7)"/><path d="M0 0 L-39.9 -3.1 A40 40 0 1 1 -37.4 14.2Z" fill="url(#pad)" stroke="#1d4a26" stroke-opacity=".5"/>
+      <g fill="#f4a8c2"><ellipse rx="6" ry="14"/><ellipse rx="6" ry="14" transform="rotate(60)"/><ellipse rx="6" ry="14" transform="rotate(120)"/></g><circle r="3.5" fill="#f6d35a"/></g>
+    <g transform="translate(880 300)"><path d="M0 0 L33.5 -6.1 A34 34 0 1 1 27.7 -19.8Z" fill="url(#pad)" stroke="#1d4a26" stroke-opacity=".5"/></g>
+  </g>
+
+  <!-- ripples -->
+  <g fill="none" stroke="#dcefea">
+    <circle cx="420" cy="80" r="2"><animate attributeName="r" values="2;60" dur="5s" repeatCount="indefinite"/><animate attributeName="opacity" values=".6;0" dur="5s" repeatCount="indefinite"/></circle>
+    <circle cx="820" cy="220" r="2"><animate attributeName="r" values="2;70" dur="6s" begin="2s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0" dur="6s" begin="2s" repeatCount="indefinite"/></circle>
+  </g>
+
+  <!-- petals -->
+  <g fill="#f2a6bf" opacity=".85">
+    <ellipse cx="300" cy="40" rx="5" ry="3"><animate attributeName="cy" values="20;320" dur="18s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="700" cy="40" rx="4" ry="2.5"><animate attributeName="cy" values="-10;320" dur="22s" begin="-8s" repeatCount="indefinite"/></ellipse>
+    <ellipse cx="980" cy="40" rx="5" ry="3"><animate attributeName="cy" values="-10;320" dur="20s" begin="-14s" repeatCount="indefinite"/></ellipse>
+  </g>
+
+  <!-- title -->
+  <g text-anchor="middle" font-family="'Instrument Serif','Iowan Old Style','Palatino Linotype',Georgia,serif">
+    <text x="600" y="168" font-size="76" fill="#f3efe8" style="paint-order:stroke" stroke="#0a1d1c" stroke-opacity=".35" stroke-width="6">hi, i'm <tspan fill="#f2a6bf" font-style="italic">abhi</tspan></text>
+    <text x="600" y="210" font-size="20" fill="#cfe0da" font-family="'JetBrains Mono',Consolas,monospace">builder of small, thoughtful things · trivandrum</text>
+  </g>
+</svg>
