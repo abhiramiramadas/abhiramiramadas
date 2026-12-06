@@ -3,6 +3,8 @@
 IT graduate · Builds things, breaks them, fixes them (eventually)
 Interested in UI/UX, web dev, and anything aesthetically pleasing for no particular reason.
 
+🐟 **New portfolio:** [koiportfolio.vercel.app](https://koiportfolio.vercel.app/)
+
 Currently learning: SAP
 
 ---
@@ -10,7 +12,8 @@ Currently learning: SAP
 ## Find me
 
 - **LinkedIn** — [linkedin.com/in/abhiramiramadas](https://www.linkedin.com/in/abhiramiramadas)
-- **Portfolio** — [abhiramiramadas-portfolio.vercel.app](https://abhiramiramadas-portfolio.vercel.app/)
+- **Portfolio** — [koiportfolio.vercel.app](https://koiportfolio.vercel.app/) · a koi pond you can lead and feed
+- **Writing** — [LessWrong](https://www.lesswrong.com/users/abhirami-ramadas) · [Substack](https://substack.com/@abhiramiramadas)
 - **Email** — abhiramiramadas2004@gmail.com
 
 ---
