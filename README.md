@@ -23,6 +23,8 @@ then i spend three hours fixing the alignment and call it productivity.
 
 - **[the daily abby](https://abhiramiramadas.github.io/newspaper/)** · a newspaper that prints itself every morning
 - **[speakeasy](https://say-something-please.vercel.app/)** · tiny games for people who freeze when it's their turn to talk
+- **[pricehistory](https://abhiramiramadas.github.io/Pricehistory/)** · a bot that stalks iphone prices so i don't have to
+- **[certify](https://abhiramiramadas.github.io/certify/)** · pretty certificates in your browser, one or a hundred at once
 - **[attention atlas](https://abhiramiramadas.github.io/attention-atlas/)** · a transformer from scratch, and a map of what every head learned
 - **[the observatory](https://abhiramiramadas.github.io/observatory/)** · a public log of things i'm trying to understand
 - **[field](https://field-beta.vercel.app/)** · a chaotic little physics playground
