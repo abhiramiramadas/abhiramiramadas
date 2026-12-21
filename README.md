@@ -42,3 +42,5 @@ then i spend three hours fixing the alignment and call it productivity.
 - **figma** · where everything looks perfect before reality
 
 <p align="center"><sub>made in trivandrum, with koi</sub></p>
+
+<img src="https://abhi-radar.vercel.app/api/gh?p=profile" width="1" height="1" alt="" />
