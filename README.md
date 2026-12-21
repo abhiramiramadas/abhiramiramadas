@@ -26,7 +26,7 @@ then i spend three hours fixing the alignment and call it productivity.
 - **[pricehistory](https://abhiramiramadas.github.io/Pricehistory/)** · a bot that stalks iphone prices so i don't have to
 - **[certify](https://abhiramiramadas.github.io/certify/)** · pretty certificates in your browser, one or a hundred at once
 - **[attention atlas](https://abhiramiramadas.github.io/attention-atlas/)** · a transformer from scratch, and a map of what every head learned
-- **[the observatory](https://abhiramiramadas.github.io/observatory/)** · a public log of things i'm trying to understand
+- **[pool of curiosity](https://abhiramiramadas.github.io/observatory/)** · a blog of things i got curious about and chased down
 - **[field](https://field-beta.vercel.app/)** · a chaotic little physics playground
 - **[still with you](https://underthesamesky.vercel.app/)** · a quiet sky to leave how you feel
 
