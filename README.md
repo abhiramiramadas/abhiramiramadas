@@ -23,6 +23,8 @@ then i spend three hours fixing the alignment and call it productivity.
 **things i made**
 
 - **[the daily abby](https://abhiramiramadas.github.io/newspaper/)** · a newspaper that prints itself every morning
+- **[how payroll runs](https://abhiramiramadas.github.io/payroll-run/)** · an sap payroll run, step by step, with a payslip that fills in as you go
+- **[sf playground](https://abhiramiramadas.github.io/sf-playground/)** · learn the successfactors api by typing queries at a pretend company
 - **[speakeasy](https://say-something-please.vercel.app/)** · tiny games for people who freeze when it's their turn to talk
 - **[pricehistory](https://abhiramiramadas.github.io/Pricehistory/)** · a bot that stalks iphone prices so i don't have to
 - **[certify](https://abhiramiramadas.github.io/certify/)** · pretty certificates in your browser, one or a hundred at once
